@@ -1,0 +1,15 @@
+body {
+  margin: 0;
+  background: #0f1b21;
+  color: white;
+
+}
+
+.img-loading {
+  display: flex;
+  flex-direction: column; 
+}
+
+.img-loading img {
+  width: 512px;
+}
